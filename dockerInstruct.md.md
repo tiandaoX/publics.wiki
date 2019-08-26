@@ -1,7 +1,7 @@
-``查看本地镜像：docker images 
-``查询docker公有仓库的镜像：docker search 需要的镜像名 
-``选择仓库的镜像拉取：docker pull 镜像名（不指定具体名字会拉取最新版本） 
-``查看镜像的详细信息：docker inspect <镜像ID> 
+'查看本地镜像：docker images '
+'查询docker公有仓库的镜像：docker search 需要的镜像名' 
+'选择仓库的镜像拉取：docker pull 镜像名（不指定具体名字会拉取最新版本）' 
+'查看镜像的详细信息：docker inspect <镜像ID>' 
 #创建镜像 
 ##三种创建方式 
 ·基于已有的镜像容器创建：pause是否暂停容器 
